@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>GitHub Storage</title>
+
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+
+<body>
+
+<header class="topbar">
+
+<h1>GitHub Storage</h1>
+
+<button id="themeToggle">🌙</button>
+
+</header>
+
+
+<div id="loginPage" class="center">
+
+<div class="card login-card">
+
+<h2>Storage Login</h2>
+
+<input type="password" id="pin" placeholder="Enter PIN">
+
+<button onclick="login()">Login</button>
+
+</div>
+
+</div>
+
+
+<div id="app" class="hidden">
+
+<div class="container">
+
+<div class="upload-panel">
+
+<input type="file" id="fileInput" multiple>
+
+<button onclick="uploadFile()">Upload</button>
+
+</div>
+
+
+<div class="usage-container">
+
+<div class="usage-bar">
+<div id="usageFill"></div>
+</div>
+
+<p id="usageText">0 MB / 1 GB</p>
+
+</div>
+
+<div id="fileSections"></div>
+
+</div>
+
+</div>
+
+
+<div id="previewModal" class="modal hidden">
+
+<div class="modal-content">
+
+<span class="close" onclick="closePreview()">✖</span>
+
+<div id="previewContent"></div>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
