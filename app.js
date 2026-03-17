@@ -370,7 +370,12 @@ async function deleteFile(path){
     }
     
     }
-
+    document.getElementById("pin").addEventListener("keydown",(e)=>{
+        if(e.key==="Enter"){
+        e.preventDefault()
+        login()
+        }
+        })
 function copyLink(path){
 
 const url=`https://raw.githubusercontent.com/wagedev/github-storage/main/${path}`

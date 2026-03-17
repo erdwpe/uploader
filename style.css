@@ -96,7 +96,11 @@
         grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
         gap:20px;
         }
-        
+        .file-item p{
+            word-break:break-all;
+            font-size:13px;
+            }
+
         .file-item{
         border:3px solid black;
         padding:15px;
@@ -105,7 +109,7 @@
         }
     
     .file-actions{
-    
+    flex-wrap: wrap;
     display:flex;
     gap:8px;
     margin-top:10px;
@@ -187,3 +191,37 @@
     max-height:80vh;
     
     }
+
+    @media (max-width:600px){
+
+        body{
+        padding:10px;
+        }
+        
+        .topbar{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+        }
+        
+        .container{
+        padding:10px;
+        }
+        
+        .upload-panel{
+        flex-direction:column;
+        }
+        
+        .file-grid{
+        grid-template-columns:1fr;
+        }
+        
+        .file-item{
+        font-size:14px;
+        }
+        
+        button{
+        width:100%;
+        }
+        
+        }
